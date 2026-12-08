@@ -1,4 +1,7 @@
-# News-Website
+<p align="center">
+  <h1>News-Website</h1>
+  <img src="https://img.shields.io/badge/ARKlight-252525?style=for-the-badge&logoColor=F5C66A" alt="ARKlight" />
+</p>
 
 This is a trial of trying to make https://github.com/freeCodeCamp/news website using the capabilities
 ARKlight provides. It's permissive MIT License is the reason for it being choosen to be a good candidate.
